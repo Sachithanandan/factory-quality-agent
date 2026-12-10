@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.venv/
+.chroma/
+results/eval_latest.json
+results/eval_degraded.json
+.pytest_cache/

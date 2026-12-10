@@ -1,0 +1,202 @@
+[
+  {
+    "chunking": "heading",
+    "chunks": 80,
+    "retriever": "dense[tfidf-char]",
+    "recall@1": 0.933,
+    "recall@5": 1.0,
+    "mrr": 0.967
+  },
+  {
+    "chunking": "whole",
+    "chunks": 20,
+    "retriever": "dense[tfidf-char]",
+    "recall@1": 0.9,
+    "recall@5": 1.0,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-40",
+    "chunks": 56,
+    "retriever": "dense[tfidf-char]",
+    "recall@1": 0.9,
+    "recall@5": 1.0,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-80",
+    "chunks": 29,
+    "retriever": "dense[tfidf-char]",
+    "recall@1": 0.9,
+    "recall@5": 1.0,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-160",
+    "chunks": 20,
+    "retriever": "dense[tfidf-char]",
+    "recall@1": 0.9,
+    "recall@5": 1.0,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-80",
+    "chunks": 29,
+    "retriever": "hybrid[bm25+dense[tfidf-word]]",
+    "recall@1": 0.9,
+    "recall@5": 1.0,
+    "mrr": 0.942
+  },
+  {
+    "chunking": "words-80",
+    "chunks": 29,
+    "retriever": "hybrid[bm25+dense[tfidf-char]]",
+    "recall@1": 0.9,
+    "recall@5": 1.0,
+    "mrr": 0.942
+  },
+  {
+    "chunking": "whole",
+    "chunks": 20,
+    "retriever": "bm25",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "whole",
+    "chunks": 20,
+    "retriever": "hybrid[bm25+dense[tfidf-word]]",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "whole",
+    "chunks": 20,
+    "retriever": "hybrid[bm25+dense[tfidf-char]]",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-40",
+    "chunks": 56,
+    "retriever": "hybrid[bm25+dense[tfidf-char]]",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-160",
+    "chunks": 20,
+    "retriever": "bm25",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-160",
+    "chunks": 20,
+    "retriever": "hybrid[bm25+dense[tfidf-word]]",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-160",
+    "chunks": 20,
+    "retriever": "hybrid[bm25+dense[tfidf-char]]",
+    "recall@1": 0.933,
+    "recall@5": 0.967,
+    "mrr": 0.95
+  },
+  {
+    "chunking": "words-40",
+    "chunks": 56,
+    "retriever": "bm25",
+    "recall@1": 0.9,
+    "recall@5": 0.967,
+    "mrr": 0.933
+  },
+  {
+    "chunking": "words-40",
+    "chunks": 56,
+    "retriever": "hybrid[bm25+dense[tfidf-word]]",
+    "recall@1": 0.9,
+    "recall@5": 0.967,
+    "mrr": 0.933
+  },
+  {
+    "chunking": "words-80",
+    "chunks": 29,
+    "retriever": "bm25",
+    "recall@1": 0.9,
+    "recall@5": 0.967,
+    "mrr": 0.933
+  },
+  {
+    "chunking": "heading",
+    "chunks": 80,
+    "retriever": "hybrid[bm25+dense[tfidf-word]]",
+    "recall@1": 0.867,
+    "recall@5": 0.967,
+    "mrr": 0.917
+  },
+  {
+    "chunking": "heading",
+    "chunks": 80,
+    "retriever": "hybrid[bm25+dense[tfidf-char]]",
+    "recall@1": 0.867,
+    "recall@5": 0.967,
+    "mrr": 0.911
+  },
+  {
+    "chunking": "heading",
+    "chunks": 80,
+    "retriever": "bm25",
+    "recall@1": 0.833,
+    "recall@5": 0.967,
+    "mrr": 0.894
+  },
+  {
+    "chunking": "whole",
+    "chunks": 20,
+    "retriever": "dense[tfidf-word]",
+    "recall@1": 0.8,
+    "recall@5": 0.967,
+    "mrr": 0.883
+  },
+  {
+    "chunking": "heading",
+    "chunks": 80,
+    "retriever": "dense[tfidf-word]",
+    "recall@1": 0.8,
+    "recall@5": 0.967,
+    "mrr": 0.883
+  },
+  {
+    "chunking": "words-40",
+    "chunks": 56,
+    "retriever": "dense[tfidf-word]",
+    "recall@1": 0.8,
+    "recall@5": 0.967,
+    "mrr": 0.883
+  },
+  {
+    "chunking": "words-80",
+    "chunks": 29,
+    "retriever": "dense[tfidf-word]",
+    "recall@1": 0.8,
+    "recall@5": 0.967,
+    "mrr": 0.883
+  },
+  {
+    "chunking": "words-160",
+    "chunks": 20,
+    "retriever": "dense[tfidf-word]",
+    "recall@1": 0.8,
+    "recall@5": 0.967,
+    "mrr": 0.883
+  }
+]

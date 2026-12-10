@@ -1,0 +1,63 @@
+@prefix q: <http://example.org/quality#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+q:SOP_001 a q:SOP ; rdfs:label "SOP-001: Scratch inspection and surface rework" ; q:sopId "SOP-001" .
+q:scratch a q:DefectType ; q:handledBy q:SOP_001 .
+q:scratch q:affects q:remote_casing .
+q:scratch q:affects q:display_lens .
+q:SOP_002 a q:SOP ; rdfs:label "SOP-002: Dent assessment and casing replacement" ; q:sopId "SOP-002" .
+q:dent a q:DefectType ; q:handledBy q:SOP_002 .
+q:dent q:affects q:remote_casing .
+q:dent q:affects q:battery_cover .
+q:SOP_003 a q:SOP ; rdfs:label "SOP-003: Misalignment and offset correction" ; q:sopId "SOP-003" .
+q:misalignment a q:DefectType ; q:handledBy q:SOP_003 .
+q:misalignment q:affects q:button_panel .
+q:misalignment q:affects q:display_lens .
+q:misalignment q:affects q:label_sticker .
+q:SOP_004 a q:SOP ; rdfs:label "SOP-004: Missing component handling" ; q:sopId "SOP-004" .
+q:missing_component a q:DefectType ; q:handledBy q:SOP_004 .
+q:missing_component q:affects q:pcb_main .
+q:missing_component q:affects q:button_panel .
+q:SOP_005 a q:SOP ; rdfs:label "SOP-005: Solder bridge rework on PCB assemblies" ; q:sopId "SOP-005" .
+q:solder_bridge a q:DefectType ; q:handledBy q:SOP_005 .
+q:solder_bridge q:affects q:pcb_main .
+q:SOP_006 a q:SOP ; rdfs:label "SOP-006: Crack containment and fracture analysis" ; q:sopId "SOP-006" .
+q:crack a q:DefectType ; q:handledBy q:SOP_006 .
+q:crack q:affects q:remote_casing .
+q:crack q:affects q:display_lens .
+q:crack q:affects q:battery_cover .
+q:SOP_007 a q:SOP ; rdfs:label "SOP-007: Discoloration and surface finish deviation" ; q:sopId "SOP-007" .
+q:discoloration a q:DefectType ; q:handledBy q:SOP_007 .
+q:discoloration q:affects q:remote_casing .
+q:discoloration q:affects q:button_panel .
+q:SOP_008 a q:SOP ; rdfs:label "SOP-008: Label error correction" ; q:sopId "SOP-008" .
+q:label_error a q:DefectType ; q:handledBy q:SOP_008 .
+q:label_error q:affects q:label_sticker .
+q:SOP_009 a q:SOP ; rdfs:label "SOP-009: Remote casing handling" ; q:sopId "SOP-009" .
+q:remote_casing a q:Part ; q:handledBy q:SOP_009 .
+q:SOP_010 a q:SOP ; rdfs:label "SOP-010: Button panel assembly checks" ; q:sopId "SOP-010" .
+q:button_panel a q:Part ; q:handledBy q:SOP_010 .
+q:SOP_011 a q:SOP ; rdfs:label "SOP-011: Main PCB handling and ESD control" ; q:sopId "SOP-011" .
+q:pcb_main a q:Part ; q:handledBy q:SOP_011 .
+q:SOP_012 a q:SOP ; rdfs:label "SOP-012: Battery cover fit and safety checks" ; q:sopId "SOP-012" .
+q:battery_cover a q:Part ; q:handledBy q:SOP_012 .
+q:SOP_013 a q:SOP ; rdfs:label "SOP-013: Display lens cleaning and handling" ; q:sopId "SOP-013" .
+q:display_lens a q:Part ; q:handledBy q:SOP_013 .
+q:SOP_014 a q:SOP ; rdfs:label "SOP-014: Label printing and application" ; q:sopId "SOP-014" .
+q:label_sticker a q:Part ; q:handledBy q:SOP_014 .
+q:SOP_015 a q:SOP ; rdfs:label "SOP-015: Severity classification matrix" ; q:sopId "SOP-015" .
+q:SOP_015 q:role "severity" .
+q:SOP_016 a q:SOP ; rdfs:label "SOP-016: Containment and line stop" ; q:sopId "SOP-016" .
+q:SOP_016 q:role "containment" .
+q:SOP_017 a q:SOP ; rdfs:label "SOP-017: Root cause analysis using 5-Why" ; q:sopId "SOP-017" .
+q:SOP_017 q:role "root_cause" .
+q:SOP_018 a q:SOP ; rdfs:label "SOP-018: Escalation to the quality manager" ; q:sopId "SOP-018" .
+q:SOP_018 q:role "escalation" .
+q:SOP_019 a q:SOP ; rdfs:label "SOP-019: Rework and re-inspection" ; q:sopId "SOP-019" .
+q:SOP_019 q:role "rework" .
+q:SOP_020 a q:SOP ; rdfs:label "SOP-020: Scrap disposal and records" ; q:sopId "SOP-020" .
+q:SOP_020 q:role "scrap" .
+
+q:high q:requires q:SOP_018 .
+q:critical q:requires q:SOP_018 .
+q:critical q:requires q:SOP_016 .

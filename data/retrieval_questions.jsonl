@@ -1,0 +1,30 @@
+{"qid": "R-001", "question": "How do I polish a small scratch on the casing?", "expected_sop": "SOP-001"}
+{"qid": "R-002", "question": "Scuff marks from the conveyor on the lens, what should I check?", "expected_sop": "SOP-001"}
+{"qid": "R-003", "question": "How deep can a dent be before we replace the casing?", "expected_sop": "SOP-002"}
+{"qid": "R-004", "question": "Battery cover is pressed in after packing, what is the procedure?", "expected_sop": "SOP-002"}
+{"qid": "R-005", "question": "Button panel sits skewed, how do I re-seat it?", "expected_sop": "SOP-003"}
+{"qid": "R-006", "question": "Lens is off-centre by about 1 mm, how do I correct it?", "expected_sop": "SOP-003"}
+{"qid": "R-007", "question": "A screw was not fitted, what do we check in the feeder log?", "expected_sop": "SOP-004"}
+{"qid": "R-008", "question": "Capacitor not populated after pick and place, what next?", "expected_sop": "SOP-004"}
+{"qid": "R-009", "question": "How do I remove a solder bridge between two pins?", "expected_sop": "SOP-005"}
+{"qid": "R-010", "question": "Board does not power on after reflow, pads look joined", "expected_sop": "SOP-005"}
+{"qid": "R-011", "question": "What to do with a fractured housing?", "expected_sop": "SOP-006"}
+{"qid": "R-012", "question": "Battery cover split with a sharp edge", "expected_sop": "SOP-006"}
+{"qid": "R-013", "question": "Casing looks yellow compared with the master sample", "expected_sop": "SOP-007"}
+{"qid": "R-014", "question": "What Delta E value means reject for colour?", "expected_sop": "SOP-007"}
+{"qid": "R-015", "question": "Barcode does not scan on the label", "expected_sop": "SOP-008"}
+{"qid": "R-016", "question": "Wrong model number printed, how do we reprint?", "expected_sop": "SOP-008"}
+{"qid": "R-017", "question": "How many layers of casings can be stacked in a tray?", "expected_sop": "SOP-009"}
+{"qid": "R-018", "question": "How do I press-test each button?", "expected_sop": "SOP-010"}
+{"qid": "R-019", "question": "What ESD precautions apply to the main board?", "expected_sop": "SOP-011"}
+{"qid": "R-020", "question": "How do I check battery cover latch force?", "expected_sop": "SOP-012"}
+{"qid": "R-021", "question": "Which wipes can I use to clean the display lens?", "expected_sop": "SOP-013"}
+{"qid": "R-022", "question": "Who verifies the first label of a batch?", "expected_sop": "SOP-014"}
+{"qid": "R-023", "question": "How do I decide whether an incident is high or medium severity?", "expected_sop": "SOP-015"}
+{"qid": "R-024", "question": "When must we stop the line?", "expected_sop": "SOP-016"}
+{"qid": "R-025", "question": "How do we run a 5-Why analysis?", "expected_sop": "SOP-017"}
+{"qid": "R-026", "question": "How quickly must a critical incident be escalated?", "expected_sop": "SOP-018"}
+{"qid": "R-027", "question": "Where can units be reworked and how are they re-inspected?", "expected_sop": "SOP-019"}
+{"qid": "R-028", "question": "How do we dispose of scrapped PCBs?", "expected_sop": "SOP-020"}
+{"qid": "R-029", "question": "Burn smell from the battery compartment, how severe is it?", "expected_sop": "SOP-015"}
+{"qid": "R-030", "question": "Who decides on customer notification?", "expected_sop": "SOP-018"}
