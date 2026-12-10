@@ -1,0 +1,45 @@
+name: tests-and-evals
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Unit, tool, RAG and golden-case tests
+        run: pytest
+      - name: Eval with regression gate (fails the build if any metric drops > 2 points)
+        run: python -m qagent.evaluation.run --llm "${QAGENT_LLM:-stub}" --gate --max-drop 0.02
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: results/eval_latest.json
+
+  # Shows the gate working: the degraded model release must be rejected.
+  regression-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - name: Degraded model must fail the gate
+        run: |
+          if python -m qagent.evaluation.run --llm stub:v0-degraded --gate --out results/eval_degraded.json; then
+            echo "Gate did NOT catch the regression"; exit 1
+          else
+            echo "Gate caught the regression as expected"
+          fi
